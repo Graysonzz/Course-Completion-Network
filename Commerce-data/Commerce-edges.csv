@@ -1,0 +1,222 @@
+from_course,to_course,relationship,requirement_group,group_logic,group_id,timing_rule,edge_model_status
+MATH 100,COMM 190,Corequisite,C1,OR,COMM190_C_C1,During or Before,Course relationship
+MATH 116,COMM 190,Corequisite,C1,OR,COMM190_C_C1,During or Before,Course relationship
+COMM 101,COMM 202,Prerequisite,P1,OR,COMM202_P_P1,Before,Course relationship
+MGMT 100,COMM 202,Prerequisite,P1,OR,COMM202_P_P1,Before,Course relationship
+COMM 105,COMM 202,Prerequisite,P2,OR,COMM202_P_P2,Before,Course relationship
+MGMT 110,COMM 202,Prerequisite,P2,OR,COMM202_P_P2,Before,Course relationship
+ENGL 3 credits (requirement),COMM 202,Prerequisite,P3,AND,COMM202_P_P3,Before,Non-course requirement
+COMM 101,COMM 203,Prerequisite,P1,OR,COMM203_P_P1,Before,Course relationship
+MGMT 100,COMM 203,Prerequisite,P1,OR,COMM203_P_P1,Before,Course relationship
+COMM 105,COMM 203,Prerequisite,P2,OR,COMM203_P_P2,Before,Course relationship
+MGMT 110,COMM 203,Prerequisite,P2,OR,COMM203_P_P2,Before,Course relationship
+COMM 192,COMM 203,Prerequisite,P3,OR,COMM203_P_P3,Before,Course relationship
+MGMT 230,COMM 203,Prerequisite,P3,OR,COMM203_P_P3,Before,Course relationship
+ECON 101,COMM 203,Prerequisite,P4,AND,COMM203_P_P4,Before,Course relationship
+ECON 102,COMM 203,Prerequisite,P5,AND,COMM203_P_P5,Before,Course relationship
+COMM 190,COMM 204,Prerequisite,P1,AND,COMM204_P_P1,Before,Course relationship
+COMM 101,COMM 204,Prerequisite,P2,OR,COMM204_P_P2,Before,Course relationship
+MGMT 100,COMM 204,Prerequisite,P2,OR,COMM204_P_P2,Before,Course relationship
+COMM 105,COMM 204,Prerequisite,P3,OR,COMM204_P_P3,Before,Course relationship
+MGMT 110,COMM 204,Prerequisite,P3,OR,COMM204_P_P3,Before,Course relationship
+MATH 100,COMM 204,Prerequisite,P4,OR,COMM204_P_P4,Before,Course relationship
+MATH 116,COMM 204,Prerequisite,P4,OR,COMM204_P_P4,Before,Course relationship
+STAT 121,COMM 204,Prerequisite,P5,OR,COMM204_P_P5,Before,Course relationship
+STAT 124,COMM 204,Prerequisite,P5,OR,COMM204_P_P5,Before,Course relationship
+ENGL 3 credits (requirement),COMM 204,Prerequisite,P6,AND,COMM204_P_P6,Before,Non-course requirement
+COMM 101,COMM 205,Prerequisite,P1,OR,COMM205_P_P1,Before,Course relationship
+MGMT 100,COMM 205,Prerequisite,P1,OR,COMM205_P_P1,Before,Course relationship
+COMM 105,COMM 205,Prerequisite,P2,OR,COMM205_P_P2,Before,Course relationship
+MGMT 110,COMM 205,Prerequisite,P2,OR,COMM205_P_P2,Before,Course relationship
+ENGL 3 credits (requirement),COMM 205,Prerequisite,P3,AND,COMM205_P_P3,Before,Non-course requirement
+COMM 101,COMM 280,Prerequisite,P1,OR,COMM280_P_P1,Before,Course relationship
+MGMT 100,COMM 280,Prerequisite,P1,OR,COMM280_P_P1,Before,Course relationship
+COMM 105,COMM 280,Prerequisite,P2,OR,COMM280_P_P2,Before,Course relationship
+MGMT 110,COMM 280,Prerequisite,P2,OR,COMM280_P_P2,Before,Course relationship
+ENGL 3 credits (requirement),COMM 280,Prerequisite,P3,AND,COMM280_P_P3,Before,Non-course requirement
+COMM 101,COMM 293,Prerequisite,P1,OR,COMM293_P_P1,Before,Course relationship
+MGMT 100,COMM 293,Prerequisite,P1,OR,COMM293_P_P1,Before,Course relationship
+COMM 105,COMM 293,Prerequisite,P2,OR,COMM293_P_P2,Before,Course relationship
+MGMT 110,COMM 293,Prerequisite,P2,OR,COMM293_P_P2,Before,Course relationship
+MATH 100,COMM 293,Prerequisite,P3,OR,COMM293_P_P3,Before,Course relationship
+MATH 116,COMM 293,Prerequisite,P3,OR,COMM293_P_P3,Before,Course relationship
+ENGL 3 credits (requirement),COMM 293,Prerequisite,P4,AND,COMM293_P_P4,Before,Non-course requirement
+COMM 101,COMM 294,Prerequisite,P1,OR,COMM294_P_P1,Before,Course relationship
+MGMT 100,COMM 294,Prerequisite,P1,OR,COMM294_P_P1,Before,Course relationship
+COMM 105,COMM 294,Prerequisite,P2,OR,COMM294_P_P2,Before,Course relationship
+MGMT 110,COMM 294,Prerequisite,P2,OR,COMM294_P_P2,Before,Course relationship
+COMM 293,COMM 294,Prerequisite,P3,OR,COMM294_P_P3,Before,Course relationship
+MGMT 201,COMM 294,Prerequisite,P3,OR,COMM294_P_P3,Before,Course relationship
+ENGL 3 credits (requirement),COMM 294,Prerequisite,P4,AND,COMM294_P_P4,Before,Non-course requirement
+COMM 190,COMM 296,Prerequisite,P1,AND,COMM296_P_P1,Before,Course relationship
+COMM 293,COMM 296,Corequisite,C1,OR,COMM296_C_C1,During or Before,Course relationship
+MGMT 201,COMM 296,Corequisite,C1,OR,COMM296_C_C1,During or Before,Course relationship
+ECON 295,COMM 296,Corequisite,C1,OR,COMM296_C_C1,During or Before,Course relationship
+COMM 101,COMM 298,Prerequisite,P1,OR,COMM298_P_P1,Before,Course relationship
+MGMT 100,COMM 298,Prerequisite,P1,OR,COMM298_P_P1,Before,Course relationship
+COMM 105,COMM 298,Prerequisite,P2,OR,COMM298_P_P2,Before,Course relationship
+MGMT 110,COMM 298,Prerequisite,P2,OR,COMM298_P_P2,Before,Course relationship
+ENGL 3 credits (requirement),COMM 298,Prerequisite,P3,AND,COMM298_P_P3,Before,Non-course requirement
+COMM 190,COMM 298,Corequisite,C1,AND,COMM298_C_C1,During or Before,Course relationship
+COMM 293,COMM 298,Corequisite,C2,OR,COMM298_C_C2,During or Before,Course relationship
+MGMT 201,COMM 298,Corequisite,C2,OR,COMM298_C_C2,During or Before,Course relationship
+ECON 295,COMM 298,Corequisite,C2,OR,COMM298_C_C2,During or Before,Course relationship
+COMM 301,COMM 302,Prerequisite,P1,OR,COMM302_P_P1,Before,Course relationship
+COOP 401,COMM 302,Prerequisite,P1,OR,COMM302_P_P1,Before,Course relationship
+COMM 203,COMM 303,Prerequisite,P1,OR,COMM303_P_P1,Before,Course relationship
+MGMT 411,COMM 303,Prerequisite,P1,OR,COMM303_P_P1,Before,Course relationship
+COMM 203,COMM 304,Prerequisite,P1,OR,COMM304_P_P1,Before,Course relationship
+MGMT 411,COMM 304,Prerequisite,P1,OR,COMM304_P_P1,Before,Course relationship
+COMM 203,COMM 305,Prerequisite,P1,OR,COMM305_P_P1,Before,Course relationship
+MGMT 411,COMM 305,Prerequisite,P1,OR,COMM305_P_P1,Before,Course relationship
+COMM 203,COMM 308,Prerequisite,P1,OR,COMM308_P_P1,Before,Course relationship
+MGMT 411,COMM 308,Prerequisite,P1,OR,COMM308_P_P1,Before,Course relationship
+STAT 121,COMM 324,Prerequisite,P1,OR,COMM324_P_P1,Before,Course relationship
+STAT 124,COMM 324,Prerequisite,P1,OR,COMM324_P_P1,Before,Course relationship
+COMM 203,COMM 324,Prerequisite,P2,OR,COMM324_P_P2,Before,Course relationship
+MGMT 411,COMM 324,Prerequisite,P2,OR,COMM324_P_P2,Before,Course relationship
+COMM 205,COMM 324,Prerequisite,P3,OR,COMM324_P_P3,Before,Course relationship
+MGMT 250,COMM 324,Prerequisite,P3,OR,COMM324_P_P3,Before,Course relationship
+COMM 205,COMM 335,Prerequisite,P1,OR,COMM335_P_P1,Before,Course relationship
+MGMT 250,COMM 335,Prerequisite,P1,OR,COMM335_P_P1,Before,Course relationship
+COMM 293,COMM 353,Prerequisite,P1,OR,COMM353_P_P1,Before,Course relationship
+MGMT 201,COMM 353,Prerequisite,P1,OR,COMM353_P_P1,Before,Course relationship
+COMM 294,COMM 353,Prerequisite,P2,OR,COMM353_P_P2,Before,Course relationship
+MGMT 202,COMM 353,Prerequisite,P2,OR,COMM353_P_P2,Before,Course relationship
+COMM 298,COMM 353,Corequisite,C1,OR,COMM353_C_C1,During or Before,Course relationship
+MGMT 310,COMM 353,Corequisite,C1,OR,COMM353_C_C1,During or Before,Course relationship
+COMM 190,COMM 354,Prerequisite,P1,AND,COMM354_P_P1,Before,Course relationship
+STAT 121,COMM 354,Prerequisite,P2,OR,COMM354_P_P2,Before,Course relationship
+STAT 124,COMM 354,Prerequisite,P2,OR,COMM354_P_P2,Before,Course relationship
+COMM 294,COMM 354,Prerequisite,P3,OR,COMM354_P_P3,Before,Course relationship
+MGMT 202,COMM 354,Prerequisite,P3,OR,COMM354_P_P3,Before,Course relationship
+COMM 293,COMM 355,Prerequisite,P1,OR,COMM355_P_P1,Before,Course relationship
+MGMT 201,COMM 355,Prerequisite,P1,OR,COMM355_P_P1,Before,Course relationship
+COMM 296,COMM 362,Prerequisite,P1,OR,COMM362_P_P1,Before,Course relationship
+MGMT 220,COMM 362,Prerequisite,P1,OR,COMM362_P_P1,Before,Course relationship
+COMM 296,COMM 363,Prerequisite,P1,OR,COMM363_P_P1,Before,Course relationship
+MGMT 220,COMM 363,Prerequisite,P1,OR,COMM363_P_P1,Before,Course relationship
+COMM 190,COMM 365,Prerequisite,P1,AND,COMM365_P_P1,Before,Course relationship
+ECON 295,COMM 365,Prerequisite,P2,AND,COMM365_P_P2,Before,Course relationship
+STAT 121,COMM 365,Prerequisite,P3,OR,COMM365_P_P3,Before,Course relationship
+STAT 124,COMM 365,Prerequisite,P3,OR,COMM365_P_P3,Before,Course relationship
+COMM 296,COMM 365,Prerequisite,P4,OR,COMM365_P_P4,Before,Course relationship
+MGMT 220,COMM 365,Prerequisite,P4,OR,COMM365_P_P4,Before,Course relationship
+COMM 296,COMM 366,Prerequisite,P1,OR,COMM366_P_P1,Before,Course relationship
+MGMT 220,COMM 366,Prerequisite,P1,OR,COMM366_P_P1,Before,Course relationship
+COMM 298,COMM 370,Prerequisite,P1,OR,COMM370_P_P1,Before,Course relationship
+MGMT 310,COMM 370,Prerequisite,P1,OR,COMM370_P_P1,Before,Course relationship
+COMM 298,COMM 371,Prerequisite,P1,OR,COMM371_P_P1,Before,Course relationship
+MGMT 310,COMM 371,Prerequisite,P1,OR,COMM371_P_P1,Before,Course relationship
+COMM 370,COMM 374,Prerequisite,P1,OR,COMM374_P_P1,Before,Course relationship
+MGMT 437,COMM 374,Prerequisite,P1,OR,COMM374_P_P1,Before,Course relationship
+COMM 371,COMM 374,Prerequisite,P2,OR,COMM374_P_P2,Before,Course relationship
+MGMT 436,COMM 374,Prerequisite,P2,OR,COMM374_P_P2,Before,Course relationship
+COMM 370,COMM 377,Prerequisite,P1,OR,COMM377_P_P1,Before,Course relationship
+MGMT 437,COMM 377,Prerequisite,P1,OR,COMM377_P_P1,Before,Course relationship
+COMM 101,COMM 382,Prerequisite,P1,OR,COMM382_P_P1,Before,Course relationship
+MGMT 100,COMM 382,Prerequisite,P1,OR,COMM382_P_P1,Before,Course relationship
+COMM 105,COMM 382,Prerequisite,P2,OR,COMM382_P_P2,Before,Course relationship
+MGMT 110,COMM 382,Prerequisite,P2,OR,COMM382_P_P2,Before,Course relationship
+ENGL 3 credits (requirement),COMM 382,Prerequisite,P3,AND,COMM382_P_P3,Before,Non-course requirement
+COMM 101,COMM 387,Prerequisite,P1,OR,COMM387_P_P1,Before,Course relationship
+MGMT 100,COMM 387,Prerequisite,P1,OR,COMM387_P_P1,Before,Course relationship
+COMM 105,COMM 387,Prerequisite,P2,OR,COMM387_P_P2,Before,Course relationship
+MGMT 110,COMM 387,Prerequisite,P2,OR,COMM387_P_P2,Before,Course relationship
+ENGL 3 credits (requirement),COMM 387,Prerequisite,P3,AND,COMM387_P_P3,Before,Non-course requirement
+COMM 101,COMM 389,Prerequisite,P1,OR,COMM389_P_P1,Before,Course relationship
+MGMT 100,COMM 389,Prerequisite,P1,OR,COMM389_P_P1,Before,Course relationship
+COMM 105,COMM 389,Prerequisite,P2,OR,COMM389_P_P2,Before,Course relationship
+MGMT 110,COMM 389,Prerequisite,P2,OR,COMM389_P_P2,Before,Course relationship
+ENGL 3 credits (requirement),COMM 389,Prerequisite,P3,AND,COMM389_P_P3,Before,Non-course requirement
+COMM 101,COMM 393,Prerequisite,P1,OR,COMM393_P_P1,Before,Course relationship
+MGMT 100,COMM 393,Prerequisite,P1,OR,COMM393_P_P1,Before,Course relationship
+COMM 105,COMM 393,Prerequisite,P2,OR,COMM393_P_P2,Before,Course relationship
+MGMT 110,COMM 393,Prerequisite,P2,OR,COMM393_P_P2,Before,Course relationship
+ENGL 3 credits (requirement),COMM 393,Prerequisite,P3,AND,COMM393_P_P3,Before,Non-course requirement
+COMM 101,COMM 394,Prerequisite,P1,OR,COMM394_P_P1,Before,Course relationship
+MGMT 100,COMM 394,Prerequisite,P1,OR,COMM394_P_P1,Before,Course relationship
+COMM 105,COMM 394,Prerequisite,P2,OR,COMM394_P_P2,Before,Course relationship
+MGMT 110,COMM 394,Prerequisite,P2,OR,COMM394_P_P2,Before,Course relationship
+ENGL 3 credits (requirement),COMM 394,Prerequisite,P3,AND,COMM394_P_P3,Before,Non-course requirement
+ECON 295,COMM 394,Prerequisite,P4,AND,COMM394_P_P4,Before,Course relationship
+COMM 101,COMM 396,Prerequisite,P1,OR,COMM396_P_P1,Before,Course relationship
+MGMT 100,COMM 396,Prerequisite,P1,OR,COMM396_P_P1,Before,Course relationship
+COMM 105,COMM 396,Prerequisite,P2,OR,COMM396_P_P2,Before,Course relationship
+MGMT 110,COMM 396,Prerequisite,P2,OR,COMM396_P_P2,Before,Course relationship
+ENGL 3 credits (requirement),COMM 396,Prerequisite,P3,AND,COMM396_P_P3,Before,Non-course requirement
+COMM 101,COMM 398,Prerequisite,P1,OR,COMM398_P_P1,Before,Course relationship
+MGMT 100,COMM 398,Prerequisite,P1,OR,COMM398_P_P1,Before,Course relationship
+COMM 105,COMM 398,Prerequisite,P2,OR,COMM398_P_P2,Before,Course relationship
+MGMT 110,COMM 398,Prerequisite,P2,OR,COMM398_P_P2,Before,Course relationship
+ENGL 3 credits (requirement),COMM 398,Prerequisite,P3,AND,COMM398_P_P3,Before,Non-course requirement
+COMM 101,COMM 399,Prerequisite,P1,OR,COMM399_P_P1,Before,Course relationship
+MGMT 100,COMM 399,Prerequisite,P1,OR,COMM399_P_P1,Before,Course relationship
+COMM 105,COMM 399,Prerequisite,P2,OR,COMM399_P_P2,Before,Course relationship
+MGMT 110,COMM 399,Prerequisite,P2,OR,COMM399_P_P2,Before,Course relationship
+ENGL 3 credits (requirement),COMM 399,Prerequisite,P3,AND,COMM399_P_P3,Before,Non-course requirement
+COMM 491,COMM 400,Corequisite,C1,AND,COMM400_C_C1,During or Before,Course relationship
+COMM 302,COMM 401,Prerequisite,P1,OR,COMM401_P_P1,Before,Course relationship
+COOP 402,COMM 401,Prerequisite,P1,OR,COMM401_P_P1,Before,Course relationship
+COMM 401,COMM 402,Prerequisite,P1,OR,COMM402_P_P1,Before,Course relationship
+COOP 403,COMM 402,Prerequisite,P1,OR,COMM402_P_P1,Before,Course relationship
+COMM 203,COMM 405,Prerequisite,P1,OR,COMM405_P_P1,Before,Course relationship
+MGMT 411,COMM 405,Prerequisite,P1,OR,COMM405_P_P1,Before,Course relationship
+COMM 203,COMM 410,Prerequisite,P1,OR,COMM410_P_P1,Before,Course relationship
+MGMT 411,COMM 410,Prerequisite,P1,OR,COMM410_P_P1,Before,Course relationship
+COMM 203,COMM 412,Prerequisite,P1,OR,COMM412_P_P1,Before,Course relationship
+MGMT 411,COMM 412,Prerequisite,P1,OR,COMM412_P_P1,Before,Course relationship
+COMM 204,COMM 414,Prerequisite,P1,OR,COMM414_P_P1,Before,Course relationship
+MGMT 355,COMM 414,Prerequisite,P1,OR,COMM414_P_P1,Before,Course relationship
+ECON 295,COMM 415,Prerequisite,P1,OR,COMM415_P_P1,Before,Course relationship
+ECON 204,COMM 415,Prerequisite,P1,OR,COMM415_P_P1,Before,Course relationship
+COMM 203,COMM 433,Prerequisite,P1,OR,COMM433_P_P1,Before,Course relationship
+MGMT 411,COMM 433,Prerequisite,P1,OR,COMM433_P_P1,Before,Course relationship
+COMM 393,COMM 433,Prerequisite,P2,OR,COMM433_P_P2,Before,Course relationship
+MGMT 480,COMM 433,Prerequisite,P2,OR,COMM433_P_P2,Before,Course relationship
+COMM 335,COMM 436,Prerequisite,P1,AND,COMM436_P_P1,Before,Course relationship
+COMM 335,COMM 437,Prerequisite,P1,AND,COMM437_P_P1,Before,Course relationship
+COMM 205,COMM 438,Prerequisite,P1,OR,COMM438_P_P1,Before,Course relationship
+MGMT 250,COMM 438,Prerequisite,P1,OR,COMM438_P_P1,Before,Course relationship
+COMM 335,COMM 439,Prerequisite,P1,AND,COMM439_P_P1,Before,Course relationship
+COMM 204,COMM 443,Prerequisite,P1,OR,COMM443_P_P1,Before,Course relationship
+MGMT 355,COMM 443,Prerequisite,P1,OR,COMM443_P_P1,Before,Course relationship
+COMM 101,COMM 447,Prerequisite,P1,OR,COMM447_P_P1,Before,Course relationship
+MGMT 100,COMM 447,Prerequisite,P1,OR,COMM447_P_P1,Before,Course relationship
+COMM 105,COMM 447,Prerequisite,P2,OR,COMM447_P_P2,Before,Course relationship
+MGMT 110,COMM 447,Prerequisite,P2,OR,COMM447_P_P2,Before,Course relationship
+ENGL 3 credits (requirement),COMM 447,Prerequisite,P3,AND,COMM447_P_P3,Before,Non-course requirement
+ECON 295,COMM 447,Prerequisite,P4,AND,COMM447_P_P4,Before,Course relationship
+COMM 204,COMM 449,Prerequisite,P1,OR,COMM449_P_P1,Before,Course relationship
+MGMT 355,COMM 449,Prerequisite,P1,OR,COMM449_P_P1,Before,Course relationship
+COMM 353,COMM 450,Prerequisite,P1,OR,COMM450_P_P1,Before,Course relationship
+MGMT 300,COMM 450,Prerequisite,P1,OR,COMM450_P_P1,Before,Course relationship
+COMM 450,COMM 453,Prerequisite,P1,OR,COMM453_P_P1,Before,Course relationship
+MGMT 304,COMM 453,Prerequisite,P1,OR,COMM453_P_P1,Before,Course relationship
+COMM 294,COMM 454,Prerequisite,P1,OR,COMM454_P_P1,Before,Course relationship
+MGMT 202,COMM 454,Prerequisite,P1,OR,COMM454_P_P1,Before,Course relationship
+COMM 450,COMM 455,Prerequisite,P1,OR,COMM455_P_P1,Before,Course relationship
+MGMT 304,COMM 455,Prerequisite,P1,OR,COMM455_P_P1,Before,Course relationship
+COMM 296,COMM 467,Prerequisite,P1,OR,COMM467_P_P1,Before,Course relationship
+MGMT 220,COMM 467,Prerequisite,P1,OR,COMM467_P_P1,Before,Course relationship
+COMM 370,COMM 470,Prerequisite,P1,OR,COMM470_P_P1,Before,Course relationship
+MGMT 437,COMM 470,Prerequisite,P1,OR,COMM470_P_P1,Before,Course relationship
+COMM 371,COMM 470,Prerequisite,P2,OR,COMM470_P_P2,Before,Course relationship
+MGMT 436,COMM 470,Prerequisite,P2,OR,COMM470_P_P2,Before,Course relationship
+COMM 370,COMM 471,Prerequisite,P1,OR,COMM471_P_P1,Before,Course relationship
+MGMT 437,COMM 471,Prerequisite,P1,OR,COMM471_P_P1,Before,Course relationship
+COMM 370,COMM 472,Prerequisite,P1,OR,COMM472_P_P1,Before,Course relationship
+MGMT 437,COMM 472,Prerequisite,P1,OR,COMM472_P_P1,Before,Course relationship
+COMM 374,COMM 474,Prerequisite,P1,AND,COMM474_P_P1,Before,Course relationship
+COMM 296,COMM 482,Prerequisite,P1,OR,COMM482_P_P1,Before,Course relationship
+MGMT 220,COMM 482,Prerequisite,P1,OR,COMM482_P_P1,Before,Course relationship
+COMM 382,COMM 485,Prerequisite,P1,AND,COMM485_P_P1,Before,Course relationship
+COMM 396,COMM 491,Prerequisite,P1,OR,COMM491_P_P1,Before,Course relationship
+MGMT 240,COMM 491,Prerequisite,P1,OR,COMM491_P_P1,Before,Course relationship
+COMM 396,COMM 493,Prerequisite,P1,OR,COMM493_P_P1,Before,Course relationship
+MGMT 240,COMM 493,Prerequisite,P1,OR,COMM493_P_P1,Before,Course relationship
+COMM 101,COMM 499,Prerequisite,P1,OR,COMM499_P_P1,Before,Course relationship
+MGMT 100,COMM 499,Prerequisite,P1,OR,COMM499_P_P1,Before,Course relationship
+COMM 105,COMM 499,Prerequisite,P2,OR,COMM499_P_P2,Before,Course relationship
+MGMT 110,COMM 499,Prerequisite,P2,OR,COMM499_P_P2,Before,Course relationship
+ENGL 3 credits (requirement),COMM 499,Prerequisite,P3,AND,COMM499_P_P3,Before,Non-course requirement

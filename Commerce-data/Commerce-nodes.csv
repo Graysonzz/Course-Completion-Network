@@ -1,0 +1,103 @@
+course_code,year_level,requirement_type,requirement_group,prerequisite_groups,corequisite_groups,standing_requirement
+COMM 101,100,Alternative Required,CORE_01,,,
+COMM 105,100,Alternative Required,CORE_02,,,
+COMM 190,100,Required,CORE_03,,"MATH 100,MATH 116",
+COMM 192,100,Alternative Required,CORE_04,,,
+COMM 202,200,Required,CORE_10,"COMM 101,MGMT 100;COMM 105,MGMT 110;ENGL 3 credits",,Second-year
+COMM 203,200,Alternative Required,CORE_11,"COMM 101,MGMT 100;COMM 105,MGMT 110;COMM 192,MGMT 230;ECON 101;ECON 102",,Second-year
+COMM 204,200,Alternative Required,CORE_12,"COMM 190;COMM 101,MGMT 100;COMM 105,MGMT 110;MATH 100,MATH 116;STAT 121,STAT 124;ENGL 3 credits",,Second-year
+COMM 205,200,Alternative Required,CORE_13,"COMM 101,MGMT 100;COMM 105,MGMT 110;ENGL 3 credits",,Second-year
+COMM 280,200,Potential Required Elective ,,"COMM 101,MGMT 100;COMM 105,MGMT 110;ENGL 3 credits",,Second-year
+COMM 293,200,Alternative Required,CORE_14,"COMM 101,MGMT 100;COMM 105,MGMT 110;MATH 100,MATH 116;ENGL 3 credits",,Second-year
+COMM 294,200,Alternative Required,CORE_15,"COMM 101,MGMT 100;COMM 105,MGMT 110;COMM 293,MGMT 201;ENGL 3 credits",,Second-year
+COMM 296,200,Alternative Required,CORE_16,COMM 190,"COMM 293,MGMT 201,ECON 295",Second-year
+COMM 298,200,Alternative Required,CORE_17,"COMM 101,MGMT 100;COMM 105,MGMT 110;ENGL 3 credits","COMM 190;COMM 293,MGMT 201,ECON 295",Second-year
+COMM 301,300,Potential Required Elective ,,,,
+COMM 302,300,Potential Required Elective ,,"COMM 301,COOP 401",,
+COMM 303,300,Potential Required Elective ,,"COMM 203,MGMT 411",,Third-year
+COMM 304,300,Potential Required Elective ,,"COMM 203,MGMT 411",,Third-year
+COMM 305,300,Potential Required Elective ,,"COMM 203,MGMT 411",,Third-year
+COMM 308,300,Potential Required Elective ,,"COMM 203,MGMT 411",,Third-year
+COMM 324,300,Potential Required Elective ,,"STAT 121,STAT 124;COMM 203,MGMT 411;COMM 205,MGMT 250",,Third-year
+COMM 335,300,Potential Required Elective ,,"COMM 205,MGMT 250",,Third-year
+COMM 353,300,Potential Required Elective ,,"COMM 293,MGMT 201;COMM 294,MGMT 202","COMM 298,MGMT 310",Third-year
+COMM 354,300,Potential Required Elective ,,"COMM 190;STAT 121,STAT 124;COMM 294,MGMT 202",,Third-year
+COMM 355,300,Potential Required Elective ,,"COMM 293,MGMT 201",,Third-year
+COMM 362,300,Potential Required Elective ,,"COMM 296,MGMT 220",,Third-year
+COMM 363,300,Potential Required Elective ,,"COMM 296,MGMT 220",,Third-year
+COMM 365,300,Potential Required Elective ,,"COMM 190;ECON 295;STAT 121,STAT 124;COMM 296,MGMT 220",,Third-year
+COMM 366,300,Potential Required Elective ,,"COMM 296,MGMT 220",,Third-year
+COMM 370,300,Potential Required Elective ,,"COMM 298,MGMT 310",,Third-year
+COMM 371,300,Potential Required Elective ,,"COMM 298,MGMT 310",,Third-year
+COMM 374,300,Potential Required Elective ,,"COMM 370,MGMT 437;COMM 371,MGMT 436",,Third-year
+COMM 377,300,Potential Required Elective ,,"COMM 370,MGMT 437",,Third-year
+COMM 382,300,Potential Required Elective ,,"COMM 101,MGMT 100;COMM 105,MGMT 110;ENGL 3 credits",,Third-year
+COMM 387,300,Potential Required Elective ,,"COMM 101,MGMT 100;COMM 105,MGMT 110;ENGL 3 credits",,Third-year
+COMM 389,300,Potential Required Elective ,,"COMM 101,MGMT 100;COMM 105,MGMT 110;ENGL 3 credits",,Third-year
+COMM 393,300,Alternative Required,CORE_19,"COMM 101,MGMT 100;COMM 105,MGMT 110;ENGL 3 credits",,Third-year
+COMM 394,300,Alternative Required,CORE_20,"COMM 101,MGMT 100;COMM 105,MGMT 110;ENGL 3 credits;ECON 295",,Third-year
+COMM 396,300,Alternative Required,CORE_21,"COMM 101,MGMT 100;COMM 105,MGMT 110;ENGL 3 credits",,Third-year
+COMM 398,300,Required,CORE_22,"COMM 101,MGMT 100;COMM 105,MGMT 110;ENGL 3 credits",,Third-year
+COMM 399,300,Potential Required Elective ,,"COMM 101,MGMT 100;COMM 105,MGMT 110;ENGL 3 credits",,Third-year
+COMM 400,400,Required,CORE_23,,COMM 491,Fourth-year
+COMM 401,400,Potential Required Elective ,,"COMM 302,COOP 402",,
+COMM 402,400,Potential Required Elective ,,"COMM 401,COOP 403",,
+COMM 405,400,Potential Required Elective ,,"COMM 203,MGMT 411",,Third-year
+COMM 410,400,Potential Required Elective ,,"COMM 203,MGMT 411",,Third-year
+COMM 412,400,Potential Required Elective ,,"COMM 203,MGMT 411",,Third-year
+COMM 414,400,Potential Required Elective ,,"COMM 204,MGMT 355",,Third-year
+COMM 415,400,Potential Required Elective ,,"ECON 295,ECON 204",,Third-year
+COMM 421,400,Potential Required Elective ,,,,Third-year
+COMM 433,400,Potential Required Elective ,,"COMM 203,MGMT 411;COMM 393,MGMT 480",,Third-year
+COMM 436,400,Potential Required Elective ,,COMM 335,,Third-year
+COMM 437,400,Potential Required Elective ,,COMM 335,,Third-year
+COMM 438,400,Potential Required Elective ,,"COMM 205,MGMT 250",,Third-year
+COMM 439,400,Potential Required Elective ,,COMM 335,,Third-year
+COMM 443,400,Potential Required Elective ,,"COMM 204,MGMT 355",,Third-year
+COMM 447,400,Potential Required Elective ,,"COMM 101,MGMT 100;COMM 105,MGMT 110;ENGL 3 credits;ECON 295",,Third-year
+COMM 449,400,Potential Required Elective ,,"COMM 204,MGMT 355",,Third-year
+COMM 450,400,Potential Required Elective ,,"COMM 353,MGMT 300",,Third-year
+COMM 453,400,Potential Required Elective ,,"COMM 450,MGMT 304",,Third-year
+COMM 454,400,Potential Required Elective ,,"COMM 294,MGMT 202",,Third-year
+COMM 455,400,Potential Required Elective ,,"COMM 450,MGMT 304",,Third-year
+COMM 467,400,Potential Required Elective ,,"COMM 296,MGMT 220",,Third-year
+COMM 470,400,Potential Required Elective ,,"COMM 370,MGMT 437;COMM 371,MGMT 436",,Third-year
+COMM 471,400,Potential Required Elective ,,"COMM 370,MGMT 437",,Third-year
+COMM 472,400,Potential Required Elective ,,"COMM 370,MGMT 437",,Third-year
+COMM 474,400,Potential Required Elective ,,COMM 374,,Third-year
+COMM 482,400,Potential Required Elective ,,"COMM 296,MGMT 220",,Third-year
+COMM 485,400,Potential Required Elective ,,COMM 382,,Third-year
+COMM 491,400,Alternative Required,CORE_24,"COMM 396,MGMT 240",,Fourth-year
+COMM 493,400,Potential Required Elective ,,"COMM 396,MGMT 240",,Fourth-year
+COMM 495,400,Potential Required Elective ,,,,Fourth-year
+COMM 499,400,Potential Required Elective ,,"COMM 101,MGMT 100;COMM 105,MGMT 110;ENGL 3 credits",,Fourth-year
+COOP 401,400,Prerequisite Only / Scope Review,,,,
+COOP 402,400,Prerequisite Only / Scope Review,,,,
+COOP 403,400,Prerequisite Only / Scope Review,,,,
+ECON 101,100,Required,CORE_05,,,
+ECON 102,100,Required,CORE_06,,,
+ECON 204,200,Prerequisite Only / Scope Review,,,,
+ECON 295,200,Required,CORE_18,,,
+MATH 100,100,Alternative Required,CORE_08,,,
+MATH 116,100,Alternative Required,CORE_08,,,
+MGMT 100,100,Alternative Required,CORE_01,,,
+MGMT 110,100,Alternative Required,CORE_02,,,
+MGMT 201,200,Alternative Required,CORE_14,,,
+MGMT 202,200,Alternative Required,CORE_15,,,
+MGMT 220,200,Alternative Required,CORE_16,,,
+MGMT 230,200,Alternative Required,CORE_04,,,
+MGMT 240,200,Alternative Required,CORE_21,,,
+MGMT 250,200,Alternative Required,CORE_13,,,
+MGMT 300,300,Prerequisite Only / Scope Review,,,,
+MGMT 304,300,Prerequisite Only / Scope Review,,,,
+MGMT 310,300,Alternative Required,CORE_17,,,
+MGMT 355,300,Alternative Required,CORE_12,,,
+MGMT 380,300,Alternative Required,CORE_20,,,
+MGMT 411,400,Alternative Required,CORE_11,,,
+MGMT 436,400,Prerequisite Only / Scope Review,,,,
+MGMT 437,400,Prerequisite Only / Scope Review,,,,
+MGMT 480,400,Alternative Required,CORE_19,,,
+MGMT 481,400,Alternative Required,CORE_24,,,
+STAT 121,100,Alternative Required,CORE_09,,,
+STAT 124,100,Alternative Required,CORE_09,,,
+ENGL 3 credits (requirement),,,,,,
