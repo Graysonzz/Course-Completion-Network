@@ -1,1 +1,1 @@
-# Course-Completion-Network
+# Course-Completion-Network for CS 
