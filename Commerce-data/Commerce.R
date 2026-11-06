@@ -219,3 +219,23 @@ legend(
 layout(1)
 
 if (!interactive()) dev.off()
+
+# Commerce network summary
+cat("Nodes:", vcount(g), "\n")
+cat("Edges:", ecount(g), "\n")
+cat("Density:", round(edge_density(g), 4), "\n")
+cat("Average degree:",
+    round(mean(degree(g)), 4), "\n")
+
+# Top 5 by out-degree
+head(
+  sort(degree(g, mode = "out"), decreasing = TRUE),
+  5
+)
+
+# Top 5 by betweenness
+head(
+  sort(betweenness(g, directed = TRUE),
+       decreasing = TRUE),
+  5
+)
