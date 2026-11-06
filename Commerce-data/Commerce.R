@@ -239,3 +239,19 @@ head(
        decreasing = TRUE),
   5
 )
+
+# Create a standardized relationship CSV
+commerce_relationships <- data.frame(
+  from_node = edges$from_course,
+  to_node = edges$to_course,
+  relationship_type = tolower(edges$relationship),
+  requirement_group = edges$group_id,
+  group_logic = edges$group_logic
+)
+
+# Export
+write.csv(
+  commerce_relationships,
+  file.path(data_dir, "Commerce-prerequisite-relationships.csv"),
+  row.names = FALSE
+)
