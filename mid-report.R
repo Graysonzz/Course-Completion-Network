@@ -1,5 +1,7 @@
 
 library(igraph)
+library(dplyr)
+
 
 # Reload updated CSV files
 nodes <- read.csv("node - Sheet1.csv", header = TRUE)
@@ -79,7 +81,10 @@ legend(
 # Check updated statistics
 cat("Number of Nodes:", vcount(g), "\n")
 cat("Number of Edges:", ecount(g), "\n")
-
+density <- edge_density(g, loops = FALSE)
+cat("Network Density:", density, "\n")
+average_degree <- mean(degree(g, mode = "all"))
+cat("Average Degree:", average_degree, "\n")
 
 # Calculate centrality measures
 
@@ -126,7 +131,50 @@ write.csv(
   "CS_Centrality_Results.csv",
   row.names = FALSE
 )
-getwd()
 
-shell.exec(getwd())
+
+
+
+# Read historical offerings
+offerings <- read.csv("offerings.csv")
+
+# Clean course names
+offerings$course <- trimws(offerings$course)
+offerings$academic_year <- trimws(offerings$academic_year)
+
+# Summarize offerings by course
+offering_summary <- offerings %>%
+  group_by(course) %>%
+  summarise(
+    Years_Recorded = n_distinct(academic_year),
+    
+    W1_Years_Offered = sum(winter_1_offerings > 0),
+    W2_Years_Offered = sum(winter_2_offerings > 0),
+    
+    W1_Years = paste(
+      academic_year[winter_1_offerings > 0],
+      collapse = ", "
+    ),
+    
+    W2_Years = paste(
+      academic_year[winter_2_offerings > 0],
+      collapse = ", "
+    ),
+    
+    Both_Terms_Count = sum(
+      winter_1_offerings > 0 & winter_2_offerings > 0
+    ),
+    
+    .groups = "drop"
+  )
+
+# Display results
+print(offering_summary)
+
+# Export results
+write.csv(
+  offering_summary,
+  "Course_Offering_Summary.csv",
+  row.names = FALSE
+)
 
