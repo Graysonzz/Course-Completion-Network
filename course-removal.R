@@ -1,5 +1,6 @@
 
 library(igraph)
+options(warn = 1)
 
 # Set working directory to the project folder
 args <- commandArgs(trailingOnly = FALSE)
@@ -54,7 +55,7 @@ get_accessible <- function(courses, groups, removed = character(0)) {
 
 
 # Run removal analysis for one degree
-run_removal <- function(program, include_reference = TRUE) {
+run_removal <- function(program, include_reference = TRUE, exclude_mgmt = FALSE) {
 
   folder <- paste0(program, "-data")
 
@@ -78,6 +79,13 @@ run_removal <- function(program, include_reference = TRUE) {
   nodes <- nodes[!duplicated(nodes$course_code), ]
 
   courses <- nodes$course_code
+
+  # Identify unavailable legacy Management courses
+  unavailable <- character(0)
+
+  if (program == "Commerce" && exclude_mgmt) {
+    unavailable <- courses[grepl("^MGMT ", courses)]
+  }
 
   # Keep prerequisite relationships only
   prereqs <- edges[
@@ -181,15 +189,20 @@ run_removal <- function(program, include_reference = TRUE) {
     vertices = data.frame(name = courses)
   )
 
+  # Remove unavailable courses from the structural graph
+  if (length(unavailable) > 0) {
+    g <- delete_vertices(g, unavailable)
+  }
+
   # Establish baseline accessibility
-  baseline <- get_accessible(courses, groups)
+  baseline <- get_accessible(
+    courses,
+    groups,
+    removed = unavailable
+  )
 
   baseline_required <- intersect(
     baseline, required_courses
-  )
-
-  baseline_required_alt <- intersect(
-    baseline, required_and_alternatives
   )
 
   cat("\nProgram:", program, "\n")
@@ -211,7 +224,9 @@ run_removal <- function(program, include_reference = TRUE) {
   results <- lapply(removal_targets, function(course) {
 
     accessible_after <- get_accessible(
-      courses, groups, removed = course
+      courses,
+      groups,
+      removed = c(unavailable, course)
     )
 
     # Newly inaccessible courses, excluding removed course
@@ -291,7 +306,63 @@ run_removal <- function(program, include_reference = TRUE) {
 }
 
 
-# Run both degree programs
+
+# Commerce inclusive model
 commerce_results <- run_removal("Commerce")
 
-chemistry_results <- run_removal("Chemistry")
+write.csv(
+  commerce_results,
+  "Commerce-data/Commerce-inclusive-removal.csv",
+  row.names = FALSE
+)
+
+# Commerce without legacy Management courses
+commerce_restricted <- run_removal(
+  "Commerce",
+  exclude_mgmt = TRUE
+)
+
+write.csv(
+  commerce_restricted,
+  "Commerce-data/Commerce-restricted-removal.csv",
+  row.names = FALSE
+)
+
+# Restore original Commerce results
+write.csv(
+  commerce_results,
+  "Commerce-data/Commerce-removal-results.csv",
+  row.names = FALSE
+)
+
+# Chemistry inclusive model
+chemistry_results <- run_removal(
+  "Chemistry",
+  include_reference = TRUE
+)
+
+write.csv(
+  chemistry_results,
+  "Chemistry-data/Chemistry-inclusive-removal.csv",
+  row.names = FALSE
+)
+
+# Chemistry strict model
+chemistry_strict <- run_removal(
+  "Chemistry",
+  include_reference = FALSE
+)
+
+write.csv(
+  chemistry_strict,
+  "Chemistry-data/Chemistry-strict-removal.csv",
+  row.names = FALSE
+)
+
+# Restore original Chemistry results
+write.csv(
+  chemistry_results,
+  "Chemistry-data/Chemistry-removal-results.csv",
+  row.names = FALSE
+)
+
