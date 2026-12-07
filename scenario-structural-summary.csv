@@ -1,0 +1,5 @@
+"program","scenario","nodes","edges","density","average_degree","average_in_degree","average_out_degree","weak_components","largest_component","isolated_nodes","is_dag","longest_chain"
+"Commerce","inclusive",102,209,0.0202873228499321,4.09803921568628,2.04901960784314,2.04901960784314,7,90,5,TRUE,5
+"Commerce","restricted",84,130,0.0186460126219162,3.0952380952381,1.54761904761905,1.54761904761905,5,74,3,TRUE,5
+"Chemistry","inclusive",55,103,0.0346801346801347,3.74545454545455,1.87272727272727,1.87272727272727,6,41,4,TRUE,5
+"Chemistry","strict",55,69,0.0232323232323232,2.50909090909091,1.25454545454545,1.25454545454545,13,34,11,TRUE,5
