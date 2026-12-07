@@ -1,7 +1,7 @@
 
 library(igraph)
 library(dplyr)
-setwd("C:/Users/mikam/Downloads")
+setwd("C:/Users/mikam/OneDrive/Documents/datasci-data")
 nodes <- read.csv("nodes - D.csv", header = TRUE)
 edges <- read.csv("data_science_relationships.csv", header = TRUE)
 
@@ -18,6 +18,30 @@ node_courses <- unique(nodes$node_id)
 missing_courses <- setdiff(edge_courses, node_courses)
 
 missing_courses
+nodes$node_id <- trimws(nodes$node_id)
+
+edges$from_node <- trimws(edges$from_node)
+edges$to_node <- trimws(edges$to_node)
+
+# Fix common naming inconsistencies
+nodes$node_id <- gsub("PHSY", "PHYS", nodes$node_id)
+edges$from_node <- gsub("PHSY", "PHYS", edges$from_node)
+edges$to_node <- gsub("PHSY", "PHYS", edges$to_node)
+
+nodes$node_id <- gsub("^MATH220$", "MATH 220", nodes$node_id)
+edges$from_node <- gsub("^MATH220$", "MATH 220", edges$from_node)
+edges$to_node <- gsub("^MATH220$", "MATH 220", edges$to_node)
+
+new_courses <- data.frame(
+  name = c("DATA 488", "DATA 499")
+)
+
+nodes <- rbind(
+  nodes,
+  data.frame(node_id = new_courses$name)
+)
+
+nodes <- unique(nodes)
 #graphing 
 g_full <- graph_from_data_frame(
   d = edges,
@@ -206,7 +230,7 @@ write.csv(
 )
 
 # course removal
-course_to_remove <- "DATA 311"
+course_to_remove <- "DATA 419"
 
 if (course_to_remove %in% V(g_prereq)$name) {
   
@@ -328,12 +352,6 @@ write.csv(
   "D-Course_Removal_Blocked_Courses.csv",
   row.names = FALSE
 )
-
-} else {
-  
-  cat("Course not found in the prerequisite network.\n")
-  
-}
 
 offerings <- read.csv("offerings - D.csv")
 
