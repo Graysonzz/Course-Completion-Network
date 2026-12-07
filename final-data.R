@@ -12,52 +12,7 @@ edges$to_node <- trimws(edges$to_node)
 edges$relationship_type <- trimws(edges$relationship_type)
 edges$group_logic <- trimws(edges$group_logic)
 
-edge_courses <- unique(c(edges$from_node, edges$to_node))
-node_courses <- unique(nodes$node_id)
 
-missing_courses <- setdiff(edge_courses, node_courses)
-
-missing_courses
-<<<<<<< Updated upstream
-nodes$node_id <- trimws(nodes$node_id)
-
-edges$from_node <- trimws(edges$from_node)
-edges$to_node <- trimws(edges$to_node)
-
-# Fix common naming inconsistencies
-nodes$node_id <- gsub("PHSY", "PHYS", nodes$node_id)
-edges$from_node <- gsub("PHSY", "PHYS", edges$from_node)
-edges$to_node <- gsub("PHSY", "PHYS", edges$to_node)
-
-nodes$node_id <- gsub("^MATH220$", "MATH 220", nodes$node_id)
-edges$from_node <- gsub("^MATH220$", "MATH 220", edges$from_node)
-edges$to_node <- gsub("^MATH220$", "MATH 220", edges$to_node)
-
-new_courses <- data.frame(
-  name = c("DATA 488", "DATA 499")
-)
-
-nodes <- rbind(
-  nodes,
-  data.frame(node_id = new_courses$name)
-)
-
-nodes <- unique(nodes)
-=======
-
-courses_to_check <- c(
-  "MATH 220", "PHYS 121", "DATA 488",
-  "DATA 499", "PHYS 420"
-)
-
-cat("Missing from nodes:\n")
-print(setdiff(courses_to_check, nodes$node_id))
-
-cat("\nMissing from edge connections:\n")
-connected_courses <- unique(c(edges$from_node, edges$to_node))
-print(setdiff(courses_to_check, connected_courses))
->>>>>>> Stashed changes
-#graphing 
 g_full <- graph_from_data_frame(
   d = edges,
   vertices = data.frame(name = nodes$node_id),
@@ -99,7 +54,7 @@ plot(
   edge.width = 1.5,
   edge.curved = 0.2,
   margin = 0.2,
-  main = "CS Prerequisite Network"
+  main = "Data Sci Prerequisite Network"
 )
 
 legend(
