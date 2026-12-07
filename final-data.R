@@ -1,7 +1,6 @@
 
 library(igraph)
 library(dplyr)
-setwd("C:/Users/mikam/OneDrive/Documents/datasci-data")
 nodes <- read.csv("nodes - D.csv", header = TRUE)
 edges <- read.csv("data_science_relationships.csv", header = TRUE)
 
