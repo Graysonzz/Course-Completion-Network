@@ -18,6 +18,7 @@ node_courses <- unique(nodes$node_id)
 missing_courses <- setdiff(edge_courses, node_courses)
 
 missing_courses
+<<<<<<< Updated upstream
 nodes$node_id <- trimws(nodes$node_id)
 
 edges$from_node <- trimws(edges$from_node)
@@ -42,6 +43,20 @@ nodes <- rbind(
 )
 
 nodes <- unique(nodes)
+=======
+
+courses_to_check <- c(
+  "MATH 220", "PHYS 121", "DATA 488",
+  "DATA 499", "PHYS 420"
+)
+
+cat("Missing from nodes:\n")
+print(setdiff(courses_to_check, nodes$node_id))
+
+cat("\nMissing from edge connections:\n")
+connected_courses <- unique(c(edges$from_node, edges$to_node))
+print(setdiff(courses_to_check, connected_courses))
+>>>>>>> Stashed changes
 #graphing 
 g_full <- graph_from_data_frame(
   d = edges,
