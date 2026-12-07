@@ -201,8 +201,10 @@ write.csv(
 )
 
 # course removal
-course_to_remove <- "MATH 200"
-if (course_to_remove %in% V(g_prereq)$name) 
+
+course_to_remove <- "CS 315"
+
+if (course_to_remove %in% V(g_prereq)$name) {
   
   distances_from_course <- distances(
     g_prereq,
@@ -224,7 +226,7 @@ if (course_to_remove %in% V(g_prereq)$name)
   
   write.csv(
     data.frame(Affected_Course = affected_courses),
-    "Course_Removal_Affected_Courses.csv",
+    "CS101_Removal_Affected_Courses.csv",
     row.names = FALSE
   )
   
@@ -277,6 +279,16 @@ if (course_to_remove %in% V(g_prereq)$name)
     )
   
   blocked_courses <- unique(direct_impacts$to_node)
+  
+  cat("\nCOURSES WITH FAILED REQUIREMENT GROUPS\n")
+  print(blocked_courses)
+  
+} else {
+  
+  cat("Course not found in the prerequisite network.\n")
+  
+}
+
   
 # impacts 
   cat(
