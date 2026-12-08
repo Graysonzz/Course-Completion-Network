@@ -1,0 +1,4 @@
+"to_node","requirement_group","group_logic","total_prerequisites","removed_prerequisites"
+"CS 303","PREREQ_AND_CS 303","AND",3,1
+"CS 344","PREREQ_AND_CS 344","AND",3,1
+"CS 406","PREREQ_AND_CS 406","AND",2,1
