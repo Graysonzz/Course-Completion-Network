@@ -202,7 +202,7 @@ write.csv(
 
 # course removal
 
-course_to_remove <- "MATH 200"
+course_to_remove <- "CS 315"
 
 if (course_to_remove %in% V(g_prereq)$name) {
   
@@ -314,7 +314,11 @@ if (course_to_remove %in% V(g_prereq)$name) {
     row.names = FALSE
   )
   
-
+} else {
+  
+  cat("Course not found in the prerequisite network.\n")
+  
+}
 
 offerings <- read.csv("offerings.csv")
 

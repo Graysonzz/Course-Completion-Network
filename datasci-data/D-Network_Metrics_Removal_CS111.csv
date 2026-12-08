@@ -1,0 +1,3 @@
+"Network","Nodes","Edges","Density","Average_Degree","Weak_Components","Largest_Component","Isolated_Nodes","Longest_Chain_Edges"
+"Before_Removal",44,44,0.0232558139534884,2,5,36,1,4
+"After_Removal",43,39,0.0215946843853821,1.81395348837209,6,28,1,4
