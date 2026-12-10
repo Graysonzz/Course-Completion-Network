@@ -26,3 +26,7 @@ Files in `Commerce-data/`:
 - `Commerce-historical-availability.csv`: historical course availability.
 - `Commerce-centrality-results.csv`: generated centrality results.
 - `Commerce-network.pdf`: generated network plot.
+
+Computer science and data science have one script each. 
+<course>_Removal_Affected_courses  This is the file that will show which courses are affected in downstream 
+Network_Meteric_Removal_<course>   This compared the metrics before and after the removal. 
