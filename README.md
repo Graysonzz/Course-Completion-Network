@@ -28,5 +28,15 @@ Files in `Commerce-data/`:
 - `Commerce-network.pdf`: generated network plot.
 
 Computer science and data science have one script each. 
-<course>_Removal_Affected_courses  This is the file that will show which courses are affected in downstream 
-Network_Meteric_Removal_<course>   This compared the metrics before and after the removal. 
+- <course>_Removal_Affected_courses  This is the file that will show which courses are affected in downstream 
+- Network_Meteric_Removal_<course>   This compared the metrics before and after the removal. 
+
+Computer Science data set
+- offerings
+- node
+- PRE_REQ relations
+
+Data Science data set
+- offerings
+- node
+- data_Science_relationships
